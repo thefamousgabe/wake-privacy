@@ -1,12 +1,12 @@
 # Wake site
 
-The public privacy and support pages for Wake: `index.html` and `support.html`. What these pages say about the app has to match what the app does, line by line.
+The public pages for Wake: `index.html` (privacy), `support.html` and `terms.html`. What these pages say about the app has to match what the app does, line by line.
 
 Wake is a running app, never a game: no game, chase, race or arcade wording here. Its App Store name is Wake: Outrun Yesterday.
 
 ## Studio rules
 
-These come from Gabe, founder of Vile King Studio, in his own words on 23 Nov 2026. They hold for every app, site and store listing the studio makes, and they win over habit. Every Claude Code session in this repo follows them.
+These come from Gabe, in his own words on 23 Nov 2026. They hold for every app, site and store listing the studio makes, and they win over habit. Every Claude Code session in this repo follows them.
 
 1. **Finish the work.** Don't half ass anything. Build it the whole way to ship ready, with every tool in reach: build it, run the tests, look at the screen. A draft is not done.
 2. **Names and descriptions are short, reticent and unique.** Familiar and simple, never common, never redundant, never complicated. A simple metaphor or euphemism is good; "Chowbella" is the model. The goal is the most memorable name at the top of its niche.
